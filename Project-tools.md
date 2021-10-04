@@ -10,3 +10,6 @@ Packages:
 * Polybrush
 * Shader Graph
 * Photon PUN
+
+References:
+* https://learn.unity.com/project/karting-template
