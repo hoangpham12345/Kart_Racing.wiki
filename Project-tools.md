@@ -1,5 +1,3 @@
-Welcome to the Kart_Racing wiki!
-
 Tools used in this project:
 Unity 2019.4 with URP template
 
