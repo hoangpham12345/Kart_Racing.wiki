@@ -1,5 +1,5 @@
 Tools used in this project:
-Unity 2019.4 with URP template
+Unity ~~2019.4~~ 2020.3 with URP template
 
 Packages:
 * Universal RP
@@ -11,3 +11,4 @@ Packages:
 
 References:
 * https://learn.unity.com/project/karting-template
+
