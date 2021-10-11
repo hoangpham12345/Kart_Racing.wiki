@@ -1,4 +1,4 @@
 ### Branch names
-Feature branch: `feature/[TASK_ID]`, where `TASK_ID` is the ID of your task (issue) in the sprint, for example: `feature/20`  
+Feature branch: `feature/s{sprint_id}/{task_name}`, where `spring_id` is the ID of the sprint, Ex: `feature/s2/menu-ui` (avoid names with uppercase letters)  
 Development branch: `development`  
 Main branch: `main`
